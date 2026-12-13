@@ -2,7 +2,7 @@
 
 **Marketing engineer: AEO and AI search visibility, with three years of paid search and social behind it.** Pune, India (IST). Open to remote work, and to relocating (Singapore and London are the realistic ones).
 
-Contact: akry2582@gmail.com · GitHub: akarsh-roy (to confirm) · LinkedIn: to add
+Contact: akry2582@gmail.com · GitHub: [akarsh-roy](https://github.com/akarsh-roy) · LinkedIn: to add
 
 ## What I've done
 
