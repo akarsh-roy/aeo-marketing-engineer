@@ -4,6 +4,15 @@ Newest first. Each entry: what I set out to learn, how, what I made from it, and
 
 ---
 
+## 13 Dec 2026 · Content agents: competitor ads in, on-brand creative out
+
+- **How:** read Meta's Ad Library API documentation and Higgsfield's API docs. Then turned my usual pre-sprint routine into a three-step agent: read what rivals run, find the angles, brief the creative. Built with Claude Code.
+- **Learned:**
+  - The Ad Library API only returns commercial ads that were delivered in the EU, so US-only rivals still need a manual look. Google's Ads Transparency Center has no public API at all.
+  - With spend hidden, how long an ad keeps running is the best public signal that it works.
+  - Generated creative needs guardrails in code: copy built only from sourced facts, a number check that blocks rendering, no competitor or real-person likeness, and a hard cap on paid render jobs.
+- **Made:** [content-agents](content-agents/): research, concept and Higgsfield render scripts, the [agent](content-agents/agent/content-agent.md), and an example run for OnceWhile: a [competitor brief](content-agents/examples/brief.md) and [four concepts](content-agents/examples/concepts.md).
+
 ## 13 Dec 2026 · Automating the weekly Google Ads and Meta Ads check
 
 - **How:** took the checks I run on Google Ads and Meta accounts every week and wrote them down as rules, then built them with Claude Code into a script and an agent spec. Tested on synthetic exports with six problems planted.

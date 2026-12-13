@@ -1,0 +1,423 @@
+{
+  "generated": "2026-12-13T21:44",
+  "ads_analysed": 10,
+  "proven_threshold_days": 30,
+  "market_angles": {
+    "price / discount": 2,
+    "free offer": 4,
+    "social proof": 2,
+    "speed / ease": 2,
+    "pain / fear": 0,
+    "comparison": 0,
+    "authority / data": 0,
+    "outcome / results": 3,
+    "urgency": 0,
+    "AI / new channel": 3
+  },
+  "proven_angles": {
+    "price / discount": 1,
+    "free offer": 3,
+    "social proof": 1,
+    "speed / ease": 1,
+    "pain / fear": 0,
+    "comparison": 0,
+    "authority / data": 0,
+    "outcome / results": 2,
+    "urgency": 0,
+    "AI / new channel": 2
+  },
+  "unused_angles": [
+    "pain / fear",
+    "comparison",
+    "authority / data",
+    "urgency"
+  ],
+  "rare_angles": [],
+  "competitors": {
+    "Competitor A (local SEO agency)": {
+      "ads_found": 4,
+      "active": 3,
+      "proven": 3,
+      "angles": [
+        [
+          "free offer",
+          2
+        ],
+        [
+          "outcome / results",
+          2
+        ],
+        [
+          "price / discount",
+          1
+        ]
+      ],
+      "top_ads": [
+        {
+          "platform": "google",
+          "days": 152,
+          "hook": "Local SEO experts.",
+          "angles": [
+            "free offer"
+          ],
+          "cta": "get",
+          "url": ""
+        },
+        {
+          "platform": "meta",
+          "days": 135,
+          "hook": "Rank #1 on Google Maps in 90 days.",
+          "angles": [
+            "free offer",
+            "outcome / results"
+          ],
+          "cta": "book",
+          "url": ""
+        },
+        {
+          "platform": "meta",
+          "days": 90,
+          "hook": "Plumbers: get more leads without paying for ads.",
+          "angles": [
+            "outcome / results"
+          ],
+          "cta": "get",
+          "url": ""
+        }
+      ]
+    },
+    "Competitor B (review software)": {
+      "ads_found": 3,
+      "active": 3,
+      "proven": 2,
+      "angles": [
+        [
+          "free offer",
+          2
+        ],
+        [
+          "social proof",
+          2
+        ],
+        [
+          "speed / ease",
+          1
+        ],
+        [
+          "outcome / results",
+          1
+        ]
+      ],
+      "top_ads": [
+        {
+          "platform": "meta",
+          "days": 187,
+          "hook": "Get more 5-star reviews on autopilot.",
+          "angles": [
+            "free offer",
+            "social proof"
+          ],
+          "cta": "get",
+          "url": ""
+        },
+        {
+          "platform": "meta",
+          "days": 74,
+          "hook": "Send review requests in one click.",
+          "angles": [
+            "speed / ease"
+          ],
+          "cta": null,
+          "url": ""
+        },
+        {
+          "platform": "meta",
+          "days": 19,
+          "hook": "Free trial, no credit card.",
+          "angles": [
+            "free offer",
+            "social proof",
+            "outcome / results"
+          ],
+          "cta": "try",
+          "url": ""
+        }
+      ]
+    },
+    "Competitor C (AI visibility tool)": {
+      "ads_found": 3,
+      "active": 3,
+      "proven": 2,
+      "angles": [
+        [
+          "AI / new channel",
+          3
+        ],
+        [
+          "price / discount",
+          1
+        ],
+        [
+          "speed / ease",
+          1
+        ]
+      ],
+      "top_ads": [
+        {
+          "platform": "meta",
+          "days": 55,
+          "hook": "Track your brand in ChatGPT and Gemini.",
+          "angles": [
+            "price / discount",
+            "AI / new channel"
+          ],
+          "cta": null,
+          "url": ""
+        },
+        {
+          "platform": "google",
+          "days": 43,
+          "hook": "AI visibility platform for brands.",
+          "angles": [
+            "AI / new channel"
+          ],
+          "cta": "book",
+          "url": ""
+        },
+        {
+          "platform": "meta",
+          "days": 13,
+          "hook": "Easy AI rank tracking.",
+          "angles": [
+            "speed / ease",
+            "AI / new channel"
+          ],
+          "cta": null,
+          "url": ""
+        }
+      ]
+    }
+  },
+  "ads": [
+    {
+      "competitor": "Competitor A (local SEO agency)",
+      "platform": "meta",
+      "id": "1",
+      "text": "Rank #1 on Google Maps in 90 days. Book a free strategy call today. More calls from Google Local SEO for home services",
+      "headline": "More calls from Google",
+      "start": "2026-08-01",
+      "stop": "",
+      "url": "",
+      "placements": [
+        "facebook",
+        "instagram"
+      ],
+      "days": 135,
+      "active": true,
+      "angles": [
+        "free offer",
+        "outcome / results"
+      ],
+      "hook": "Rank #1 on Google Maps in 90 days.",
+      "cta": "book",
+      "proven": true
+    },
+    {
+      "competitor": "Competitor A (local SEO agency)",
+      "platform": "meta",
+      "id": "2",
+      "text": "Plumbers: get more leads without paying for ads. Join 400+ contractors growing with us. More leads, less ad spend",
+      "headline": "More leads, less ad spend",
+      "start": "2026-09-15",
+      "stop": "",
+      "url": "",
+      "placements": [
+        "facebook",
+        "instagram"
+      ],
+      "days": 90,
+      "active": true,
+      "angles": [
+        "outcome / results"
+      ],
+      "hook": "Plumbers: get more leads without paying for ads.",
+      "cta": "get",
+      "proven": true
+    },
+    {
+      "competitor": "Competitor A (local SEO agency)",
+      "platform": "meta",
+      "id": "3",
+      "text": "Black Friday: 30% off your first 3 months of local SEO. 30% off local SEO",
+      "headline": "30% off local SEO",
+      "start": "2026-11-20",
+      "stop": "2026-11-30",
+      "url": "",
+      "placements": [
+        "facebook",
+        "instagram"
+      ],
+      "days": 11,
+      "active": false,
+      "angles": [
+        "price / discount"
+      ],
+      "hook": "Black Friday: 30% off your first 3 months of local SEO.",
+      "cta": null,
+      "proven": false
+    },
+    {
+      "competitor": "Competitor B (review software)",
+      "platform": "meta",
+      "id": "4",
+      "text": "Get more 5-star reviews on autopilot. Rated 4.8 stars by 2,000 businesses. More reviews, automatically Start your free trial",
+      "headline": "More reviews, automatically",
+      "start": "2026-06-10",
+      "stop": "",
+      "url": "",
+      "placements": [
+        "facebook",
+        "instagram"
+      ],
+      "days": 187,
+      "active": true,
+      "angles": [
+        "free offer",
+        "social proof"
+      ],
+      "hook": "Get more 5-star reviews on autopilot.",
+      "cta": "get",
+      "proven": true
+    },
+    {
+      "competitor": "Competitor B (review software)",
+      "platform": "meta",
+      "id": "5",
+      "text": "Send review requests in one click. Simple setup in minutes. One-click review requests",
+      "headline": "One-click review requests",
+      "start": "2026-10-01",
+      "stop": "",
+      "url": "",
+      "placements": [
+        "facebook",
+        "instagram"
+      ],
+      "days": 74,
+      "active": true,
+      "angles": [
+        "speed / ease"
+      ],
+      "hook": "Send review requests in one click.",
+      "cta": null,
+      "proven": true
+    },
+    {
+      "competitor": "Competitor B (review software)",
+      "platform": "meta",
+      "id": "6",
+      "text": "Free trial, no credit card. More reviews means more customers. Try it free",
+      "headline": "Try it free",
+      "start": "2026-11-25",
+      "stop": "",
+      "url": "",
+      "placements": [
+        "facebook",
+        "instagram"
+      ],
+      "days": 19,
+      "active": true,
+      "angles": [
+        "free offer",
+        "social proof",
+        "outcome / results"
+      ],
+      "hook": "Free trial, no credit card.",
+      "cta": "try",
+      "proven": false
+    },
+    {
+      "competitor": "Competitor C (AI visibility tool)",
+      "platform": "meta",
+      "id": "7",
+      "text": "Track your brand in ChatGPT and Gemini. Dashboards for marketing teams, from $99/mo. AI search tracking",
+      "headline": "AI search tracking",
+      "start": "2026-10-20",
+      "stop": "",
+      "url": "",
+      "placements": [
+        "facebook",
+        "instagram"
+      ],
+      "days": 55,
+      "active": true,
+      "angles": [
+        "price / discount",
+        "AI / new channel"
+      ],
+      "hook": "Track your brand in ChatGPT and Gemini.",
+      "cta": null,
+      "proven": true
+    },
+    {
+      "competitor": "Competitor C (AI visibility tool)",
+      "platform": "meta",
+      "id": "8",
+      "text": "Easy AI rank tracking. Set up in 5 minutes. Track AI rankings",
+      "headline": "Track AI rankings",
+      "start": "2026-12-01",
+      "stop": "",
+      "url": "",
+      "placements": [
+        "facebook",
+        "instagram"
+      ],
+      "days": 13,
+      "active": true,
+      "angles": [
+        "speed / ease",
+        "AI / new channel"
+      ],
+      "hook": "Easy AI rank tracking.",
+      "cta": null,
+      "proven": false
+    },
+    {
+      "competitor": "Competitor A (local SEO agency)",
+      "platform": "google",
+      "id": "manual-0",
+      "text": "Local SEO experts. Get found on Google Maps. Free audit.",
+      "headline": "Local SEO Agency | Free Audit",
+      "start": "2026-07-15",
+      "stop": "",
+      "url": "",
+      "placements": [],
+      "days": 152,
+      "active": true,
+      "angles": [
+        "free offer"
+      ],
+      "hook": "Local SEO experts.",
+      "cta": "get",
+      "proven": true
+    },
+    {
+      "competitor": "Competitor C (AI visibility tool)",
+      "platform": "google",
+      "id": "manual-1",
+      "text": "AI visibility platform for brands. See how ChatGPT talks about you. Book a demo.",
+      "headline": "AI Search Visibility Tool",
+      "start": "2026-11-01",
+      "stop": "",
+      "url": "",
+      "placements": [],
+      "days": 43,
+      "active": true,
+      "angles": [
+        "AI / new channel"
+      ],
+      "hook": "AI visibility platform for brands.",
+      "cta": "book",
+      "proven": true
+    }
+  ]
+}

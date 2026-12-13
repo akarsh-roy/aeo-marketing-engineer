@@ -75,7 +75,8 @@
         "tryprofound.com audit: 26 prioritized fixes",
         "ai_readiness_check.py and share_of_voice.py",
         "Free AI-visibility report for US local businesses",
-        "Weekly Google Ads + Meta Ads check agent (weekly_ads_check.py), tested on synthetic data"
+        "Weekly Google Ads + Meta Ads check agent (weekly_ads_check.py), tested on synthetic data",
+        "Content agents: competitor ad research to concepts to Higgsfield renders (example run, not yet live)"
       ]
     }
   ],
@@ -116,7 +117,8 @@
     "building": [
       "Claude Code",
       "Python (with AI help)",
-      "Paid media automation: weekly account checks, change-log review"
+      "Paid media automation: weekly account checks, change-log review",
+      "Creative automation: ad library research, concept generation, Higgsfield API"
     ]
   },
   "proof": [
@@ -143,6 +145,11 @@
     {
       "what": "Weekly Google + Meta Ads check",
       "public_url": "https://github.com/akarsh-roy/aeo-marketing-engineer/tree/main/paid-media-automation",
+      "public": true
+    },
+    {
+      "what": "Content agents",
+      "public_url": "https://github.com/akarsh-roy/aeo-marketing-engineer/tree/main/content-agents",
       "public": true
     }
   ],

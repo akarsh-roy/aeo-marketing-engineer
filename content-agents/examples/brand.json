@@ -1,0 +1,58 @@
+{
+  "_note": "OnceWhile, Akarsh's own business. Only claims with a source go in proof_points; the concept check rejects any number that isn't there.",
+  "name": "OnceWhile",
+  "landing_page": "https://oncewhile.com",
+  "cta": "Get your free report",
+  "audience_singular": "local business owner",
+  "place": "neighbourhood dental clinic",
+  "setting": "an American small-town main street feel",
+  "proof_points": [
+    {
+      "claim": "In 2025, 6% of Americans asked AI for a local business. In 2026, 45% did.",
+      "source": "BrightLocal, Local Consumer Review Survey 2025 and 2026 (as cited on oncewhile.com)"
+    }
+  ],
+  "copy_blocks": {
+    "question": "Does ChatGPT know your business?",
+    "insight": "Customers now ask AI who to call.",
+    "outcome": "how often ChatGPT, Google's AI, Gemini and Perplexity name you, and who they name instead",
+    "offer": "Get your free AI visibility report",
+    "offer_short": "a free report on how AI sees your business",
+    "offer_detail": "See how often AI assistants name you against your local competitors, with five plain-English fixes.",
+    "stat": "In 2026, 45% of Americans asked AI for a local business.",
+    "stat_meaning": "In 2025, 6% did.",
+    "pain": "A customer asks ChatGPT for a dentist near them. Whose name comes up?",
+    "pain_fix": "If it isn't yours, it's a competitor's.",
+    "comparison_line": "Find out if AI names you, or the business down the street.",
+    "price_hook": "Free. No sales call."
+  },
+  "never_use_angles": [
+    "social proof",
+    "outcome / results",
+    "urgency",
+    "speed / ease"
+  ],
+  "_why_never": "No customers, results or turnaround time to show yet, and fake urgency is off-brand. Move an angle out of this list once its proof exists.",
+  "always_test_angles": [
+    "AI / new channel"
+  ],
+  "visual_style": {
+    "look": "warm editorial photography, natural light, shallow depth of field, calm and trustworthy, not stock-photo glossy",
+    "colours": [
+      "deep navy",
+      "warm cream",
+      "electric blue accent"
+    ],
+    "text_space": "in the top third",
+    "motion": "slow push-in, gentle handheld feel, no fast cuts"
+  },
+  "higgsfield": {
+    "image_model": "higgsfield-ai/soul/v2/standard",
+    "video_model": "minimax/hailuo-2.3/standard/image-to-video"
+  },
+  "formats": [
+    "1:1 feed",
+    "4:5 feed",
+    "9:16 stories and reels"
+  ]
+}

@@ -28,3 +28,12 @@
 - **Not done:** no real account data; the Google Ads API and Meta Marketing API pull is described, not built.
 - **Undo:** revert this pull request.
 - **Check on:** 2026-12-27: run it on one real (private) export and note anything it missed.
+
+## 2026-12-14 00:30 IST · Claude Code (Opus 5.5) for Akarsh
+
+- **What:** added `content-agents/`: competitor ad research (Meta Ad Library API + hand-noted Google Ads Transparency Center ads), concept generation from a brand file with a claim check, Higgsfield API rendering (image, then image-to-video; dry run by default, job cap), an agent spec, and an example run for OnceWhile. Added it to the README, learning log, skills map and profile.
+- **Why:** Akarsh asked for "content generation agents that take list of competitors, check the ads library, and generate content tailored to my business using Higgsfield API".
+- **Evidence:** API details from docs.higgsfield.ai and Meta's ads_archive reference (read 2026-12-13). The research and concept steps ran on synthetic competitors. The render step ran end to end against a local stand-in server. One test call reached the real Higgsfield API with fake credentials by mistake and was refused (HTTP 401), so nothing was generated or charged.
+- **Not done:** no live Ad Library token or Higgsfield key used; no real creative rendered.
+- **Undo:** revert this pull request.
+- **Check on:** 2026-12-27: run it live once for OnceWhile with a small job cap and add the renders to the learning log.
