@@ -19,3 +19,12 @@
 - **What:** marked the proof links public and the GitHub username confirmed (`gh auth` shows akarsh-roy).
 - **Why:** both repos went public today.
 - **Undo:** revert this pull request.
+
+## 2026-12-13 23:30 IST · Claude Code (Opus 5.5) for Akarsh
+
+- **What:** added `paid-media-automation/`: `weekly_ads_check.py` (Google Ads + Meta Ads weekly check that flags problems and matches each to changes logged in a CHANGELOG.md, locally or on GitHub), an agent spec, an example GitHub Action, synthetic example data and a sample report. Added it to the README, learning log, skills map and profile.
+- **Why:** Akarsh asked for "a facebook ads and google ads automation weekly report check by agents and flags problems and review change logs from github", written with his full platform knowledge.
+- **Evidence:** the sample run on synthetic data catches all six planted problems and leaves the two control campaigns unflagged; `--github` was tested against this repo's own CHANGELOG.
+- **Not done:** no real account data; the Google Ads API and Meta Marketing API pull is described, not built.
+- **Undo:** revert this pull request.
+- **Check on:** 2026-12-27: run it on one real (private) export and note anything it missed.

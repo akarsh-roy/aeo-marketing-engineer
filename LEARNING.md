@@ -4,6 +4,12 @@ Newest first. Each entry: what I set out to learn, how, what I made from it, and
 
 ---
 
+## 13 Dec 2026 · Automating the weekly Google Ads and Meta Ads check
+
+- **How:** took the checks I run on Google Ads and Meta accounts every week and wrote them down as rules, then built them with Claude Code into a script and an agent spec. Tested on synthetic exports with six problems planted.
+- **Learned:** what makes an automated check trustworthy rather than noisy. Ignore small numbers. Leave broken-tracking days out of CPA comparisons, or one bad day sets off alarms everywhere. Respect conversion lag and learning periods. And keep a change log with *why*, *undo* and *check on* for every change, so a drop can be traced to what caused it.
+- **Made:** [paid-media-automation](paid-media-automation/): `weekly_ads_check.py`, the [agent](paid-media-automation/agent/weekly-ads-check.md), a scheduled GitHub Action, and a [sample report](paid-media-automation/examples/sample-report.md) that catches all six planted problems.
+
 ## 13 Dec 2026 · What a "marketing engineer" job actually asks for
 
 - **How:** read all 18 roles listed on marketingengineer.jobs (Profound, Lovable, Gong, Toast, Avenue Z, PingAura and others) and sorted what they ask for.

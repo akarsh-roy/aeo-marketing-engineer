@@ -1,0 +1,272 @@
+[
+  {
+    "level": "HIGH",
+    "platform": "google",
+    "campaign": null,
+    "title": "Possible tracking break on Thu 10 Dec",
+    "detail": "642 clicks and 0 conversions, against 49.2 conversions on an average day.",
+    "next_step": "Test the conversion tag / pixel and Conversions API on the live site now; check what was deployed that day.",
+    "possible_causes": [
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      },
+      {
+        "date": "2026-12-08",
+        "entry": "2026-12-08 10:00 IST \u00b7 Google Ads \u00b7 agent: bid-manager, approved by Akarsh",
+        "why": "Google change"
+      },
+      {
+        "date": "2026-12-11",
+        "entry": "2026-12-11 16:05 IST \u00b7 Google Ads \u00b7 agent: bid-manager, approved by Akarsh",
+        "why": "Google change"
+      }
+    ]
+  },
+  {
+    "level": "INFO",
+    "platform": "google",
+    "campaign": null,
+    "title": "Broken-tracking days left out of CPA and ROAS comparisons",
+    "detail": "Left out: 10 Dec (spend and conversions both).",
+    "next_step": "Once tracking is fixed, check whether those conversions were recovered (offline import, CAPI backfill).",
+    "possible_causes": [
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      },
+      {
+        "date": "2026-12-08",
+        "entry": "2026-12-08 10:00 IST \u00b7 Google Ads \u00b7 agent: bid-manager, approved by Akarsh",
+        "why": "Google change"
+      },
+      {
+        "date": "2026-12-11",
+        "entry": "2026-12-11 16:05 IST \u00b7 Google Ads \u00b7 agent: bid-manager, approved by Akarsh",
+        "why": "Google change"
+      }
+    ]
+  },
+  {
+    "level": "HIGH",
+    "platform": "google",
+    "campaign": "Generic - Form builder",
+    "title": "CPA up +45% week on week",
+    "detail": "CPA INR 1,034 -> INR 1,495, +66% vs target; conversions 52 -> 31 (broken-tracking days left out). CPC +14%, conversion rate -21%.",
+    "next_step": "Split the change: is it CPC (auction) or conversion rate (site, offer, audience)? See the metrics below.",
+    "possible_causes": [
+      {
+        "date": "2026-12-08",
+        "entry": "2026-12-08 10:00 IST \u00b7 Google Ads \u00b7 agent: bid-manager, approved by Akarsh",
+        "why": "names this campaign"
+      },
+      {
+        "date": "2026-12-11",
+        "entry": "2026-12-11 16:05 IST \u00b7 Google Ads \u00b7 agent: bid-manager, approved by Akarsh",
+        "why": "names this campaign"
+      },
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      }
+    ]
+  },
+  {
+    "level": "MEDIUM",
+    "platform": "google",
+    "campaign": "Generic - Form builder",
+    "title": "ROAS down -30% week on week",
+    "detail": "ROAS 2.49x -> 1.75x.",
+    "next_step": "Check average order value and product mix as well as volume; a feed or price change often shows here first.",
+    "possible_causes": [
+      {
+        "date": "2026-12-08",
+        "entry": "2026-12-08 10:00 IST \u00b7 Google Ads \u00b7 agent: bid-manager, approved by Akarsh",
+        "why": "names this campaign"
+      },
+      {
+        "date": "2026-12-11",
+        "entry": "2026-12-11 16:05 IST \u00b7 Google Ads \u00b7 agent: bid-manager, approved by Akarsh",
+        "why": "names this campaign"
+      },
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      }
+    ]
+  },
+  {
+    "level": "OPPORTUNITY",
+    "platform": "google",
+    "campaign": "Search - Competitor alts",
+    "title": "Budget-limited while beating target (35% impression share lost to budget)",
+    "detail": "CPA INR 621 against target INR 900.",
+    "next_step": "Move budget here from campaigns above target, in steps of about 20% so Smart Bidding can adjust.",
+    "possible_causes": [
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      }
+    ]
+  },
+  {
+    "level": "HIGH",
+    "platform": "meta",
+    "campaign": null,
+    "title": "Possible tracking break on Thu 10 Dec",
+    "detail": "568 clicks and 0 conversions, against 21.9 conversions on an average day.",
+    "next_step": "Test the conversion tag / pixel and Conversions API on the live site now; check what was deployed that day.",
+    "possible_causes": [
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      },
+      {
+        "date": "2026-12-03",
+        "entry": "2026-12-03 18:20 IST \u00b7 Meta Ads \u00b7 Akarsh",
+        "why": "Meta change"
+      }
+    ]
+  },
+  {
+    "level": "INFO",
+    "platform": "meta",
+    "campaign": null,
+    "title": "Broken-tracking days left out of CPA and ROAS comparisons",
+    "detail": "Left out: 10 Dec (spend and conversions both).",
+    "next_step": "Once tracking is fixed, check whether those conversions were recovered (offline import, CAPI backfill).",
+    "possible_causes": [
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      },
+      {
+        "date": "2026-12-03",
+        "entry": "2026-12-03 18:20 IST \u00b7 Meta Ads \u00b7 Akarsh",
+        "why": "Meta change"
+      }
+    ]
+  },
+  {
+    "level": "MEDIUM",
+    "platform": "meta",
+    "campaign": "Prospecting - Video",
+    "title": "CPA up +35% week on week",
+    "detail": "CPA INR 620 -> INR 839, +20% vs target; conversions 64 -> 39 (broken-tracking days left out). CPC +37%, conversion rate +1%.",
+    "next_step": "Split the change: is it CPC (auction) or conversion rate (site, offer, audience)? See the metrics below.",
+    "possible_causes": [
+      {
+        "date": "2026-12-03",
+        "entry": "2026-12-03 18:20 IST \u00b7 Meta Ads \u00b7 Akarsh",
+        "why": "names this campaign"
+      },
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      }
+    ]
+  },
+  {
+    "level": "MEDIUM",
+    "platform": "meta",
+    "campaign": "Prospecting - Video",
+    "title": "ROAS down -26% week on week",
+    "detail": "ROAS 3.68x -> 2.71x, target 3.0x.",
+    "next_step": "Check average order value and product mix as well as volume; a feed or price change often shows here first.",
+    "possible_causes": [
+      {
+        "date": "2026-12-03",
+        "entry": "2026-12-03 18:20 IST \u00b7 Meta Ads \u00b7 Akarsh",
+        "why": "names this campaign"
+      },
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      }
+    ]
+  },
+  {
+    "level": "MEDIUM",
+    "platform": "meta",
+    "campaign": "Prospecting - Video",
+    "title": "CTR down -27%",
+    "detail": "CTR 0.98% -> 0.72%.",
+    "next_step": "Google: check search terms, ad strength and new competitors in Auction insights. Meta: creative fatigue or a broader audience.",
+    "possible_causes": [
+      {
+        "date": "2026-12-03",
+        "entry": "2026-12-03 18:20 IST \u00b7 Meta Ads \u00b7 Akarsh",
+        "why": "names this campaign"
+      },
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      }
+    ]
+  },
+  {
+    "level": "MEDIUM",
+    "platform": "meta",
+    "campaign": "Prospecting - Video",
+    "title": "CPC up +39%",
+    "detail": "CPC INR 18 -> INR 25.",
+    "next_step": "Check Auction insights (Google) or CPM trend (Meta), and any bid strategy or target change.",
+    "possible_causes": [
+      {
+        "date": "2026-12-03",
+        "entry": "2026-12-03 18:20 IST \u00b7 Meta Ads \u00b7 Akarsh",
+        "why": "names this campaign"
+      },
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      }
+    ]
+  },
+  {
+    "level": "HIGH",
+    "platform": "meta",
+    "campaign": "Prospecting - Video",
+    "title": "Average daily frequency 1.74 (+32% week on week)",
+    "detail": "The same people are seeing the ads more often, and CTR is falling: creative fatigue.",
+    "next_step": "Rotate in new creative or widen the audience; exclude recent converters from prospecting. Confirm with a 7-day frequency column in Ads Manager (above about 3 is the usual warning line).",
+    "possible_causes": [
+      {
+        "date": "2026-12-03",
+        "entry": "2026-12-03 18:20 IST \u00b7 Meta Ads \u00b7 Akarsh",
+        "why": "names this campaign"
+      },
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      }
+    ]
+  },
+  {
+    "level": "HIGH",
+    "platform": "meta",
+    "campaign": "Retargeting - Cart",
+    "title": "Spend dropped to zero in the last 2 days",
+    "detail": "Spent INR 12,097 earlier in the week.",
+    "next_step": "Check for disapproved ads, a hit budget cap, a billing failure or an end date.",
+    "possible_causes": [
+      {
+        "date": "2026-12-10",
+        "entry": "2026-12-10 11:30 IST \u00b7 Website \u00b7 developer",
+        "why": "site or tracking change"
+      }
+    ]
+  }
+]
