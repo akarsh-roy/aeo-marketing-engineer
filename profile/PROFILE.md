@@ -15,6 +15,7 @@ Contact: akry2582@gmail.com · GitHub: [akarsh-roy](https://github.com/akarsh-ro
 - Audit of tryprofound.com: 26 prioritized fixes (6 Dec 2026).
 - Two Python tools, standard library only: `ai_readiness_check.py` (can AI crawlers read a site) and `share_of_voice.py` (which brands AI names). Built with Claude Code; I can walk through every part.
 - A weekly Google Ads + Meta Ads check run by an agent: flags pacing, tracking breaks, CPA and ROAS swings, budget-limited winners and creative fatigue, and matches each to the change log on GitHub ([see it](../paid-media-automation/)). Tested on synthetic data.
+- Content agents that read competitors' ads (Meta Ad Library, Google Ads Transparency Center), find the angles nobody uses, draft concepts from the business's own facts and render them with the Higgsfield API ([see it](../content-agents/)). Example run for OnceWhile; not yet run live.
 - A free AI-visibility report for US local businesses, through my own business, OnceWhile (oncewhile.com).
 
 **Education:** B.E. Computer Science, Chandigarh University, 2020–2024.

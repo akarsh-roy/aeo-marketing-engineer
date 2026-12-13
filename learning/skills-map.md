@@ -51,6 +51,9 @@ Updated 13 Dec 2026. The skill list comes from the 18 marketing engineer job pos
 | Weekly account health checks: pacing, tracking breaks, CPA/ROAS, impression share, frequency | Practiced (3 yrs by hand; now automated) | [weekly_ads_check.py](../paid-media-automation/weekly_ads_check.py), tested on synthetic data |
 | Change logs that trace performance to the change behind it | Practiced | change-log review in the weekly check; this repo's own [CHANGELOG](../CHANGELOG.md) |
 | Agents that report and humans that approve | Practiced (spec) | [weekly-ads-check agent](../paid-media-automation/agent/weekly-ads-check.md) |
+| Competitor ad research (Meta Ad Library, Google Ads Transparency Center) | Practiced (by hand on the job; now scripted) | [ad_library_research.py](../content-agents/ad_library_research.py) |
+| Creative briefs and angle testing | Practiced | [make_content.py](../content-agents/make_content.py), [example concepts](../content-agents/examples/concepts.md) |
+| AI image and video generation via API (Higgsfield) | Practiced (code, tested against a stand-in server) | [higgsfield_render.py](../content-agents/higgsfield_render.py); first live render is next |
 | Google Ads API and Meta Marketing API | Next | where the agent pulls data instead of exports |
 | AI-assistant referrals as their own channel in GA4 | Studied | method written in the playbook |
 | Attribution to pipeline in a CRM (HubSpot) | Next | |

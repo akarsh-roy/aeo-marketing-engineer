@@ -1,0 +1,102 @@
+{
+  "brand": "OnceWhile",
+  "concepts": [
+    {
+      "id": "c01",
+      "angle": "AI / new channel",
+      "why": "always tested for this brand",
+      "hook": "Does ChatGPT know your business?",
+      "primary_text": "Customers now ask AI who to call. OnceWhile shows you how often ChatGPT, Google's AI, Gemini and Perplexity name you, and who they name instead.",
+      "cta": "Get your free report",
+      "landing_page": "https://oncewhile.com",
+      "image": {
+        "model": "higgsfield-ai/soul/v2/standard",
+        "prompt": "a local business owner looking at a phone, an AI chat answer on screen recommending a business, an American small-town main street feel. warm editorial photography, natural light, shallow depth of field, calm and trustworthy, not stock-photo glossy. Colour palette: deep navy, warm cream, electric blue accent. Leave clear empty space in the top third for a headline. No text, no logos, no brand names, no real people's likenesses."
+      },
+      "video": {
+        "model": "minimax/hailuo-2.3/standard/image-to-video",
+        "prompt": "slow push-in, gentle handheld feel, no fast cuts. a local business owner looking at a phone, an AI chat answer on screen recommending a business, an American small-town main street feel.",
+        "duration": 6
+      },
+      "formats": [
+        "1:1 feed",
+        "4:5 feed",
+        "9:16 stories and reels"
+      ],
+      "status": "draft: needs human approval"
+    },
+    {
+      "id": "c02",
+      "angle": "pain / fear",
+      "why": "opening: few or no competitors use it",
+      "hook": "A customer asks ChatGPT for a dentist near them. Whose name comes up?",
+      "primary_text": "If it isn't yours, it's a competitor's. Get your free AI visibility report.",
+      "cta": "Get your free report",
+      "landing_page": "https://oncewhile.com",
+      "image": {
+        "model": "higgsfield-ai/soul/v2/standard",
+        "prompt": "an empty waiting room with an unanswered phone, soft natural light, an American small-town main street feel. warm editorial photography, natural light, shallow depth of field, calm and trustworthy, not stock-photo glossy. Colour palette: deep navy, warm cream, electric blue accent. Leave clear empty space in the top third for a headline. No text, no logos, no brand names, no real people's likenesses."
+      },
+      "video": {
+        "model": "minimax/hailuo-2.3/standard/image-to-video",
+        "prompt": "slow push-in, gentle handheld feel, no fast cuts. an empty waiting room with an unanswered phone, soft natural light, an American small-town main street feel.",
+        "duration": 6
+      },
+      "formats": [
+        "1:1 feed",
+        "4:5 feed",
+        "9:16 stories and reels"
+      ],
+      "status": "draft: needs human approval"
+    },
+    {
+      "id": "c03",
+      "angle": "comparison",
+      "why": "opening: few or no competitors use it",
+      "hook": "Your competitor got named. Did you?",
+      "primary_text": "Find out if AI names you, or the business down the street. Get your free AI visibility report.",
+      "cta": "Get your free report",
+      "landing_page": "https://oncewhile.com",
+      "image": {
+        "model": "higgsfield-ai/soul/v2/standard",
+        "prompt": "two shopfronts side by side at dusk, one lit warmly, one dark, an American small-town main street feel. warm editorial photography, natural light, shallow depth of field, calm and trustworthy, not stock-photo glossy. Colour palette: deep navy, warm cream, electric blue accent. Leave clear empty space in the top third for a headline. No text, no logos, no brand names, no real people's likenesses."
+      },
+      "video": {
+        "model": "minimax/hailuo-2.3/standard/image-to-video",
+        "prompt": "slow push-in, gentle handheld feel, no fast cuts. two shopfronts side by side at dusk, one lit warmly, one dark, an American small-town main street feel.",
+        "duration": 6
+      },
+      "formats": [
+        "1:1 feed",
+        "4:5 feed",
+        "9:16 stories and reels"
+      ],
+      "status": "draft: needs human approval"
+    },
+    {
+      "id": "c04",
+      "angle": "authority / data",
+      "why": "opening: few or no competitors use it",
+      "hook": "In 2026, 45% of Americans asked AI for a local business.",
+      "primary_text": "In 2025, 6% did. OnceWhile: a free report on how AI sees your business.",
+      "cta": "Get your free report",
+      "landing_page": "https://oncewhile.com",
+      "image": {
+        "model": "higgsfield-ai/soul/v2/standard",
+        "prompt": "a main street crowd where several people are looking at AI chat answers on their phones, an American small-town main street feel. warm editorial photography, natural light, shallow depth of field, calm and trustworthy, not stock-photo glossy. Colour palette: deep navy, warm cream, electric blue accent. Leave clear empty space in the top third for a headline. No text, no logos, no brand names, no real people's likenesses."
+      },
+      "video": {
+        "model": "minimax/hailuo-2.3/standard/image-to-video",
+        "prompt": "slow push-in, gentle handheld feel, no fast cuts. a main street crowd where several people are looking at AI chat answers on their phones, an American small-town main street feel.",
+        "duration": 6
+      },
+      "formats": [
+        "1:1 feed",
+        "4:5 feed",
+        "9:16 stories and reels"
+      ],
+      "status": "draft: needs human approval"
+    }
+  ],
+  "problems": []
+}
