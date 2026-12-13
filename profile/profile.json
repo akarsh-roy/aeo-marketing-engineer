@@ -1,0 +1,156 @@
+{
+  "updated": "2026-12-13",
+  "name": "Akarsh Roy",
+  "headline": "Marketing engineer: AEO and AI search visibility, with 3 years of paid search and social",
+  "location": {
+    "city": "Pune",
+    "country": "India",
+    "timezone": "Asia/Kolkata",
+    "remote": true,
+    "relocation": [
+      "Singapore",
+      "London",
+      "open"
+    ]
+  },
+  "contact": {
+    "email": "akry2582@gmail.com",
+    "github": "akarsh-roy (unconfirmed)",
+    "linkedin": null
+  },
+  "looking_for": {
+    "work_types": [
+      "full-time hire",
+      "contract",
+      "paid audit leading to retainer"
+    ],
+    "roles": [
+      "AEO / GEO specialist",
+      "Marketing engineer",
+      "Solutions consultant (AI search)",
+      "Ads solutions manager",
+      "Growth / performance marketer",
+      "Paid media manager"
+    ],
+    "company_types": [
+      "AI search / AEO tool startups",
+      "small B2B SaaS and AI tools with no marketing hire",
+      "consumer apps running paid user acquisition"
+    ]
+  },
+  "experience": [
+    {
+      "title": "Sr. Associate, Paid Media",
+      "company": "Omnicom Group (IPG)",
+      "location": "Pune",
+      "start": "2025-09",
+      "end": null,
+      "facts": [
+        "Paid search for Mattel in SA360 (Google Ads, Microsoft Advertising) plus Meta",
+        "MABI builds across US, CA, UK, AU",
+        "Google Search plan for White Claw",
+        "Paid social for Mattel LATAM and CBS on 7 platforms",
+        "Excel budget tool that improved KPI pacing; Q4 2025 Certificate of Excellence"
+      ]
+    },
+    {
+      "title": "Business Analyst, Performance Marketing",
+      "company": "Dentsu India",
+      "location": "Pune",
+      "start": "2024-01",
+      "end": "2025-08",
+      "facts": [
+        "Managed INR 8+ crore (~USD 0.9M) a month",
+        "Myntra app UA on Google App Campaigns and Apple Search Ads",
+        "Intel India reporting in Adobe Analytics"
+      ]
+    },
+    {
+      "title": "AI search visibility, independent",
+      "company": "OnceWhile (own business)",
+      "start": "2026-12",
+      "end": null,
+      "facts": [
+        "Tally case study",
+        "tryprofound.com audit: 26 prioritized fixes",
+        "ai_readiness_check.py and share_of_voice.py",
+        "Free AI-visibility report for US local businesses"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.E. Computer Science",
+      "school": "Chandigarh University",
+      "years": "2020-2024"
+    }
+  ],
+  "skills": {
+    "paid_media": [
+      "Google Ads",
+      "Microsoft Ads",
+      "SA360",
+      "Apple Search Ads",
+      "Meta",
+      "TikTok",
+      "LinkedIn",
+      "X",
+      "Pinterest",
+      "Snapchat",
+      "Reddit"
+    ],
+    "measurement": [
+      "GA4",
+      "Adobe Analytics",
+      "AppsFlyer",
+      "Excel"
+    ],
+    "aeo": [
+      "AI crawler and robots.txt checks",
+      "llms.txt",
+      "AI facts pages",
+      "structured data (JSON-LD)",
+      "prompt panels and share of voice"
+    ],
+    "building": [
+      "Claude Code",
+      "Python (with AI help)"
+    ]
+  },
+  "proof": [
+    {
+      "what": "Tally case study",
+      "public_url": "https://github.com/akarsh-roy/aeo-playbook/blob/main/case-studies/tally.md",
+      "public": false
+    },
+    {
+      "what": "AI readiness checker",
+      "public": false,
+      "public_url": "https://github.com/akarsh-roy/aeo-playbook/blob/main/tools/ai_readiness_check.py"
+    },
+    {
+      "what": "Share of voice tool",
+      "public": false,
+      "public_url": "https://github.com/akarsh-roy/aeo-playbook/blob/main/tools/share_of_voice.py"
+    },
+    {
+      "what": "OnceWhile free AI report",
+      "url": "https://oncewhile.com",
+      "public": true
+    }
+  ],
+  "not_done_yet": [
+    "paying AEO clients or AEO results",
+    "any certification",
+    "professional software engineering",
+    "ChatGPT Ads campaigns run",
+    "Tally panel results (not run yet)"
+  ],
+  "learning": {
+    "log": "LEARNING.md",
+    "skills_map": "learning/skills-map.md",
+    "takeaways": "learning/takeaways.md",
+    "roadmap": "learning/roadmap.md",
+    "started": "2026-12"
+  }
+}
