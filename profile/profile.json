@@ -15,7 +15,7 @@
   },
   "contact": {
     "email": "akry2582@gmail.com",
-    "github": "akarsh-roy (unconfirmed)",
+    "github": "akarsh-roy",
     "linkedin": null
   },
   "looking_for": {
@@ -121,16 +121,16 @@
     {
       "what": "Tally case study",
       "public_url": "https://github.com/akarsh-roy/aeo-playbook/blob/main/case-studies/tally.md",
-      "public": false
+      "public": true
     },
     {
       "what": "AI readiness checker",
-      "public": false,
+      "public": true,
       "public_url": "https://github.com/akarsh-roy/aeo-playbook/blob/main/tools/ai_readiness_check.py"
     },
     {
       "what": "Share of voice tool",
-      "public": false,
+      "public": true,
       "public_url": "https://github.com/akarsh-roy/aeo-playbook/blob/main/tools/share_of_voice.py"
     },
     {
