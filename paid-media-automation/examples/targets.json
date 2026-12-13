@@ -1,0 +1,17 @@
+{
+  "_note": "Synthetic example. Budgets are per week; CPA and ROAS targets apply to every campaign unless a campaign overrides them.",
+  "currency": "INR",
+  "google": {
+    "weekly_budget": 115000,
+    "target_cpa": 900,
+    "campaigns": {
+      "Brand - Search": { "target_cpa": 400 }
+    }
+  },
+  "meta": {
+    "weekly_budget": 85000,
+    "target_cpa": 700,
+    "target_roas": 3.0
+  },
+  "thresholds": {}
+}

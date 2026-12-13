@@ -39,7 +39,7 @@ Updated 13 Dec 2026. The skill list comes from the 18 marketing engineer job pos
 | Building tools with Claude Code | Practiced | both tools; I direct the build and can walk through every part |
 | Python on my own | Next | reading my tools line by line is step one |
 | LLM APIs for automated tracking (OpenAI, Anthropic, Perplexity, Gemini) | Next | roadmap, Feb–Mar 2027 |
-| Agents and workflow tools (Claude Agent SDK, n8n, Make, Clay) | Next | roadmap, Apr–May 2027 |
+| Agents and workflow tools (Claude Agent SDK, n8n, Make, Clay) | Studied | weekly ads agent spec + scheduled GitHub Action; running one end to end is next |
 
 ## Measurement and paid media
 
@@ -48,6 +48,10 @@ Updated 13 Dec 2026. The skill list comes from the 18 marketing engineer job pos
 | Google, Microsoft, Apple Search Ads, Meta and 6 more ad platforms | Practiced (3 yrs) | Dentsu and Omnicom (IPG) |
 | Budget pacing against KPI targets | Practiced | ₹8+ crore a month; Excel pacing tool, Q4 2025 Certificate of Excellence |
 | GA4, Adobe Analytics, SA360, AppsFlyer reporting | Practiced | client reporting at both agencies |
+| Weekly account health checks: pacing, tracking breaks, CPA/ROAS, impression share, frequency | Practiced (3 yrs by hand; now automated) | [weekly_ads_check.py](../paid-media-automation/weekly_ads_check.py), tested on synthetic data |
+| Change logs that trace performance to the change behind it | Practiced | change-log review in the weekly check; this repo's own [CHANGELOG](../CHANGELOG.md) |
+| Agents that report and humans that approve | Practiced (spec) | [weekly-ads-check agent](../paid-media-automation/agent/weekly-ads-check.md) |
+| Google Ads API and Meta Marketing API | Next | where the agent pulls data instead of exports |
 | AI-assistant referrals as their own channel in GA4 | Studied | method written in the playbook |
 | Attribution to pipeline in a CRM (HubSpot) | Next | |
 | ChatGPT Ads | Next | small test planned for May–Jun 2027 |

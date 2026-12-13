@@ -14,6 +14,7 @@ Contact: akry2582@gmail.com · GitHub: [akarsh-roy](https://github.com/akarsh-ro
 - Case study: how Tally, a ~10-person form builder, made AI assistants its biggest source of customers ([read it](https://github.com/akarsh-roy/aeo-playbook/blob/main/case-studies/tally.md)).
 - Audit of tryprofound.com: 26 prioritized fixes (6 Dec 2026).
 - Two Python tools, standard library only: `ai_readiness_check.py` (can AI crawlers read a site) and `share_of_voice.py` (which brands AI names). Built with Claude Code; I can walk through every part.
+- A weekly Google Ads + Meta Ads check run by an agent: flags pacing, tracking breaks, CPA and ROAS swings, budget-limited winners and creative fatigue, and matches each to the change log on GitHub ([see it](../paid-media-automation/)). Tested on synthetic data.
 - A free AI-visibility report for US local businesses, through my own business, OnceWhile (oncewhile.com).
 
 **Education:** B.E. Computer Science, Chandigarh University, 2020–2024.

@@ -1,0 +1,44 @@
+# Example only: copy to .github/workflows/weekly-ads-check.yml in a PRIVATE repo that
+# holds the ads exports and the ads CHANGELOG.md. Runs every Monday 03:30 UTC (09:00 IST)
+# and opens an issue with the report. The export step is a placeholder: use the
+# Google Ads API and Meta Marketing API, or a scheduled report that lands in the repo.
+# Create the "needs-decision" label in the repo first.
+name: Weekly ads check
+
+on:
+  schedule:
+    - cron: "30 3 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch last 14 days of exports
+        run: |
+          # Placeholder: write exports/google.csv and exports/meta.csv here.
+          test -f exports/google.csv && test -f exports/meta.csv
+
+      - name: Run the check
+        id: check
+        run: |
+          set +e
+          python3 paid-media-automation/weekly_ads_check.py \
+            --google exports/google.csv --meta exports/meta.csv \
+            --targets targets.json --changelog CHANGELOG.md \
+            --out report.md --json flags.json
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Open the weekly issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          label=""
+          if [ "${{ steps.check.outputs.code }}" = "2" ]; then label="--label needs-decision"; fi
+          gh issue create --title "Weekly ads check: week ending $(date -u +%F)" --body-file report.md $label
