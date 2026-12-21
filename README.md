@@ -17,7 +17,6 @@ Founders and hiring teams: everything here is dated and links to the work.
 | **Proof of work** | [aeo-playbook](https://github.com/akarsh-roy/aeo-playbook): Tally case study, five-move audit, 21 fixes, two Python tools |
 | **AI Visibility Tracker** | [ai-visibility-tracker](https://github.com/akarsh-roy/ai-visibility-tracker): a Google Sheets tool that tracks which brands AI answers name and which sites they cite |
 | **About me** | [profile/PROFILE.md](profile/PROFILE.md) · [profile.json](profile/profile.json) |
-| **Working together** | [offers/what-i-do-for-founders.md](offers/what-i-do-for-founders.md) |
 
 ## The short version
 

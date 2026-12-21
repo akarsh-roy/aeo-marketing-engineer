@@ -52,3 +52,10 @@
 - **Why:** they pointed to files readers can't open.
 - **Status:** published with Akarsh's yes.
 - **Undo:** revert this pull request.
+
+## 2026-12-21 21:15 IST · Claude Code (Opus 5.5) for Akarsh
+
+- **What:** removed the offers page and its link in the README.
+- **Why:** Akarsh asked for it.
+- **Status:** published with Akarsh's yes.
+- **Undo:** revert this pull request.
