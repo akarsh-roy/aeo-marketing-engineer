@@ -2,7 +2,7 @@
 
 **Marketing engineer: AEO and AI search visibility, with three years of paid search and social behind it.** Pune, India (IST). Open to remote work, and to relocating (Singapore and London are the realistic ones).
 
-Contact: akry2582@gmail.com · GitHub: [akarsh-roy](https://github.com/akarsh-roy) · LinkedIn: to add
+Contact: akry2582@gmail.com · GitHub: [akarsh-roy](https://github.com/akarsh-roy)
 
 ## What I've done
 
@@ -16,7 +16,7 @@ Contact: akry2582@gmail.com · GitHub: [akarsh-roy](https://github.com/akarsh-ro
 - Two Python tools, standard library only: `ai_readiness_check.py` (can AI crawlers read a site) and `share_of_voice.py` (which brands AI names). Built with Claude Code; I can walk through every part.
 - A weekly Google Ads + Meta Ads check run by an agent: flags pacing, tracking breaks, CPA and ROAS swings, budget-limited winners and creative fatigue, and matches each to the change log on GitHub ([see it](../paid-media-automation/)). Tested on synthetic data.
 - Content agents that read competitors' ads (Meta Ad Library, Google Ads Transparency Center), find the angles nobody uses, draft concepts from the business's own facts and render them with the Higgsfield API ([see it](../content-agents/)). Example run for OnceWhile; not yet run live.
-- A free AI-visibility report for US local businesses, through my own business, OnceWhile (oncewhile.com).
+- AI Visibility Tracker: a Google Sheets tool that records which brands AI answers name and which sites they cite, on five engines ([see it](https://github.com/akarsh-roy/ai-visibility-tracker)). An earlier version has been run on Google AI Overviews; this one is tested on its logic, not yet live.
 
 **Education:** B.E. Computer Science, Chandigarh University, 2020–2024.
 

@@ -37,3 +37,11 @@
 - **Not done:** no live Ad Library token or Higgsfield key used; no real creative rendered.
 - **Undo:** revert this pull request.
 - **Check on:** 2026-12-27: run it live once for OnceWhile with a small job cap and add the renders to the learning log.
+
+## 2026-12-21 20:42 IST · Claude Code (Opus 5.5) for Akarsh
+
+- **What:** added the AI Visibility Tracker to the README and profile; removed the US local business report and the empty LinkedIn note.
+- **Why:** the tracker wasn't mentioned anywhere, and the US report is no longer offered.
+- **Status:** waiting for Akarsh's review in the pull request.
+- **Undo:** revert this pull request.
+- **Check on:** when Akarsh shares a LinkedIn link, add it to the profile.
