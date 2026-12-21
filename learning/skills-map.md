@@ -6,7 +6,7 @@ Three levels, and I only use the first two when there's evidence:
 - **Studied:** I've read the sources and can explain it, but haven't done it for real yet.
 - **Next:** on the roadmap, not started.
 
-Updated 13 Dec 2026. The skill list comes from the 18 marketing engineer job posts I read (see [LEARNING.md](../LEARNING.md)).
+Updated 21 Dec 2026. The skill list comes from the 18 marketing engineer job posts I read (see [LEARNING.md](../LEARNING.md)).
 
 ## AI search visibility (AEO / GEO)
 
@@ -16,8 +16,8 @@ Updated 13 Dec 2026. The skill list comes from the 18 marketing engineer job pos
 | llms.txt and AI facts pages | Practiced | checker reads both; templates in aeo-playbook |
 | Breaking down why AI recommends a brand | Practiced | [Tally case study](https://github.com/akarsh-roy/aeo-playbook/blob/main/case-studies/tally.md) |
 | Turning findings into prioritized fixes | Practiced | five-move audit, 21-fix library; tryprofound.com audit (26 fixes) |
-| Share of voice and citation counting | Practiced (tool) | `share_of_voice.py`, tested on example data |
-| Running a full prompt panel (many questions × several assistants × several runs) | Next | the 150-answer Tally panel is designed, not run yet |
+| Share of voice and citation counting | Practiced (tool) | `share_of_voice.py`, used on [50 answers from OpenAI's model](https://github.com/akarsh-roy/openbot-marketing-team/blob/main/research/README.md#which-form-builder-does-openais-model-name) |
+| Running a full prompt panel (many questions × several assistants × several runs) | Next | run on OpenAI's model (10 questions, 5 runs each); the other assistants are still to do |
 | Query fan-out, citation share, off-page authority (reviews, "best of" lists, communities) | Studied | Tally case study, Profound's course outline |
 | AEO experiments with a control | Studied | plan in [roadmap.md](roadmap.md) |
 | Tools: Profound, Peec AI, Scrunch, AirOps | Studied | read their sites and checked them with my tool; haven't used them as a customer |
