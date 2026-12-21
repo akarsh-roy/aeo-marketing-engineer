@@ -4,7 +4,7 @@ Each milestone ends in something public. When it's done, it moves to [LEARNING.m
 
 | When | Learn / do | Proof it will leave |
 |---|---|---|
-| Dec 2026 | Profound University's Introduction to AEO course. Run the Tally panel (50+ answers across 5 assistants) | Results in the Tally case study |
+| Dec 2026 | Profound University's Introduction to AEO course. Run the Tally panel on the other assistants (done on OpenAI's model: 50 answers) | Results in the Tally case study |
 | Jan 2027 | AEO Foundation certification (diagnostic video, citation-table read, written answer) | Certificate and the diagnostic video |
 | Jan–Feb | Free AI visibility reports for 3 real US businesses, with their permission | Anonymized write-ups |
 | Feb–Mar | Automate the panel with the OpenAI, Anthropic and Perplexity APIs, weekly | A tracker in the aeo-playbook repo |

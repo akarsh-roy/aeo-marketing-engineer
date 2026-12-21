@@ -66,3 +66,10 @@
 - **Why:** Akarsh asked for it. The repo is a record of learning and work.
 - **Status:** published with Akarsh's yes.
 - **Undo:** revert this pull request.
+
+## 2026-12-21 21:17 IST · Claude Code (Opus 5.5) for Akarsh
+
+- **What:** described client work in general terms, and updated the Tally panel status.
+- **Why:** Akarsh asked for it, and the results of 14 December were missing here.
+- **Status:** published with Akarsh's yes.
+- **Undo:** revert this pull request.

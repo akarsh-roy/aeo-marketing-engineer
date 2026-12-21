@@ -7,7 +7,7 @@ Contact: akry2582@gmail.com · GitHub: [akarsh-roy](https://github.com/akarsh-ro
 ## What I've done
 
 **Paid media (3 years, agency side)**
-- **Sr. Associate, Paid Media, Omnicom Group (IPG), Pune**, Sep 2025 to now. Cross-engine paid search for Mattel (Google Ads and Microsoft Advertising in SA360) and Meta; market-level builds for MABI across the US, Canada, UK and Australia; lower-funnel Google Search planning for White Claw; paid social for Mattel LATAM and CBS (Meta, TikTok, LinkedIn, X, Pinterest, Snapchat, Reddit). Built an Excel budget-optimization tool that improved KPI pacing; Q4 2025 Certificate of Excellence.
+- **Sr. Associate, Paid Media, Omnicom Group (IPG), Pune**, Sep 2025 to now. Cross-engine paid search for a global toy company (Google Ads and Microsoft Advertising in SA360) and Meta; market-level builds for an international drinks company across the US, Canada, UK and Australia; lower-funnel Google Search planning for a drinks brand; paid social for toy and media brands (Meta, TikTok, LinkedIn, X, Pinterest, Snapchat, Reddit). Built an Excel budget-optimization tool that improved KPI pacing; Q4 2025 Certificate of Excellence.
 - **Business Analyst, Performance Marketing, Dentsu India, Pune**, Jan 2024 to Aug 2025. Managed ₹8+ crore (about $0.9M) a month, including app user acquisition for Myntra on Google App Campaigns and Apple Search Ads; performance reporting for Intel India in Adobe Analytics.
 
 **AI search visibility (since Dec 2026)**
@@ -24,7 +24,7 @@ Contact: akry2582@gmail.com · GitHub: [akarsh-roy](https://github.com/akarsh-ro
 
 ## Not done yet
 
-- Paying AEO clients, or AEO results with numbers. The Tally prompt panel hasn't been run.
+- Paying AEO clients, or AEO results with numbers. The Tally question panel has been run on OpenAI's model only ([50 answers](https://github.com/akarsh-roy/openbot-marketing-team/blob/main/research/README.md#which-form-builder-does-openais-model-name)); the other assistants are still to do.
 - Any certification. Profound University's AEO Foundation is planned, not done.
 - Software engineering experience. I build tools with AI; I'm not a professional developer.
 - ChatGPT Ads experience. My edge there is years of search ads, not a ChatGPT campaign.
