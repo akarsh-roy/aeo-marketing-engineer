@@ -59,3 +59,10 @@
 - **Why:** Akarsh asked for it.
 - **Status:** published with Akarsh's yes.
 - **Undo:** revert this pull request.
+
+## 2026-12-21 21:16 IST · Claude Code (Opus 5.5) for Akarsh
+
+- **What:** simplified the profile, README intro and one learning-log heading.
+- **Why:** Akarsh asked for it. The repo is a record of learning and work.
+- **Status:** published with Akarsh's yes.
+- **Undo:** revert this pull request.

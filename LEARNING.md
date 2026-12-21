@@ -43,7 +43,7 @@ Newest first. Each entry: what I set out to learn, how, what I made from it, and
 - **Learned:** AI companies run separate crawlers for search, for fetching a page a user asked about, and for training. Blocking training doesn't block search, and many sites block the wrong one. AI answers also vary from run to run, so every question needs several runs before a share-of-voice number means anything.
 - **Made:** [`ai_readiness_check.py`](https://github.com/akarsh-roy/aeo-playbook/blob/main/tools/ai_readiness_check.py) (14 AI crawlers, llms.txt, facts page, structured data, how much of the page is readable without JavaScript) and [`share_of_voice.py`](https://github.com/akarsh-roy/aeo-playbook/blob/main/tools/share_of_voice.py).
 
-## 11 Dec 2026 · What the AI-search company I'd most like to join hires for
+## 11 Dec 2026 · What an AI-search company looks for in its team
 
 - **How:** read Profound's open roles and the outline of Profound University's AEO course and certifications.
 - **Learned:** the vocabulary the industry uses: query fan-out, citation share, prompt libraries, the "fetchable, chosen, extractable" checks. And that my paid-search background is rare in AEO now that AI assistants sell ads.
