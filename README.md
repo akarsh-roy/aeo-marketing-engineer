@@ -15,6 +15,7 @@ Founders and hiring teams: everything here is dated and links to the work.
 | **Paid media automation** | [paid-media-automation](paid-media-automation/): a weekly Google Ads + Meta Ads check run by an agent, which flags problems and matches them to changes logged on GitHub |
 | **Content agents** | [content-agents](content-agents/): competitors' ads from the Meta Ad Library and Google Ads Transparency Center, turned into ad concepts for my business and rendered with the Higgsfield API |
 | **Proof of work** | [aeo-playbook](https://github.com/akarsh-roy/aeo-playbook): Tally case study, five-move audit, 21 fixes, two Python tools |
+| **AI Visibility Tracker** | [ai-visibility-tracker](https://github.com/akarsh-roy/ai-visibility-tracker): a Google Sheets tool that tracks which brands AI answers name and which sites they cite |
 | **About me** | [profile/PROFILE.md](profile/PROFILE.md) · [profile.json](profile/profile.json) |
 | **Working together** | [offers/what-i-do-for-founders.md](offers/what-i-do-for-founders.md) |
 

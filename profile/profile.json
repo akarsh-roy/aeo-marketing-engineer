@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-21",
   "name": "Akarsh Roy",
   "headline": "Marketing engineer: AEO and AI search visibility, with 3 years of paid search and social",
   "location": {
@@ -74,7 +74,7 @@
         "Tally case study",
         "tryprofound.com audit: 26 prioritized fixes",
         "ai_readiness_check.py and share_of_voice.py",
-        "Free AI-visibility report for US local businesses",
+        "AI Visibility Tracker for Google Sheets (v3 logic tested, not yet run live)",
         "Weekly Google Ads + Meta Ads check agent (weekly_ads_check.py), tested on synthetic data",
         "Content agents: competitor ad research to concepts to Higgsfield renders (example run, not yet live)"
       ]
@@ -138,11 +138,6 @@
       "public_url": "https://github.com/akarsh-roy/aeo-playbook/blob/main/tools/share_of_voice.py"
     },
     {
-      "what": "OnceWhile free AI report",
-      "url": "https://oncewhile.com",
-      "public": true
-    },
-    {
       "what": "Weekly Google + Meta Ads check",
       "public_url": "https://github.com/akarsh-roy/aeo-marketing-engineer/tree/main/paid-media-automation",
       "public": true
@@ -150,6 +145,11 @@
     {
       "what": "Content agents",
       "public_url": "https://github.com/akarsh-roy/aeo-marketing-engineer/tree/main/content-agents",
+      "public": true
+    },
+    {
+      "what": "AI Visibility Tracker",
+      "public_url": "https://github.com/akarsh-roy/ai-visibility-tracker",
       "public": true
     }
   ],
