@@ -5,38 +5,12 @@
   "location": {
     "city": "Pune",
     "country": "India",
-    "timezone": "Asia/Kolkata",
-    "remote": true,
-    "relocation": [
-      "Singapore",
-      "London",
-      "open"
-    ]
+    "timezone": "Asia/Kolkata"
   },
   "contact": {
     "email": "akry2582@gmail.com",
     "github": "akarsh-roy",
     "linkedin": null
-  },
-  "looking_for": {
-    "work_types": [
-      "full-time hire",
-      "contract",
-      "paid audit leading to retainer"
-    ],
-    "roles": [
-      "AEO / GEO specialist",
-      "Marketing engineer",
-      "Solutions consultant (AI search)",
-      "Ads solutions manager",
-      "Growth / performance marketer",
-      "Paid media manager"
-    ],
-    "company_types": [
-      "AI search / AEO tool startups",
-      "small B2B SaaS and AI tools with no marketing hire",
-      "consumer apps running paid user acquisition"
-    ]
   },
   "experience": [
     {

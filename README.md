@@ -2,7 +2,7 @@
 
 **I ran paid search and social for three years at Omnicom (IPG) and Dentsu. Since December 2026 I've been learning AEO (getting a brand named when buyers ask ChatGPT, Gemini, Perplexity or Google's AI) and building the tools to measure it. This repo is the record: what I studied, what I built from it, and what's next.**
 
-Founders and hiring teams: everything here is dated and links to the work.
+Everything here is dated and links to the work.
 
 ## At a glance
 
