@@ -10,7 +10,7 @@ The same work a performance team does before every creative sprint: look at the 
 | 2. Concepts | [`make_content.py`](make_content.py) | Picks angles to test, drafts copy **only from your business's own sourced facts**, writes image and video prompts |
 | 3. Render | [`higgsfield_render.py`](higgsfield_render.py) | Sends approved concepts to Higgsfield: text-to-image, then image-to-video. Dry run by default |
 | The agent | [`agent/content-agent.md`](agent/content-agent.md) | Runs all three, rewrites the copy in the brand's voice, and stops for approval twice |
-| Example | [`examples/`](examples/) | A run for **OnceWhile**, my own business, against three synthetic competitors |
+| Example | [`examples/`](examples/) | A run for **OnceWhile**, my own business, against three synthetic competitors. It uses the offer from early December 2026, a free AI report, which has ended; [OnceWhile](https://oncewhile.com) now builds AI employees for founders in India |
 
 ```text
 competitors.csv ─► ad_library_research.py ─► brief.md ─┐

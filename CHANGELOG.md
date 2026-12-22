@@ -73,3 +73,10 @@
 - **Why:** Akarsh asked for it, and the results of 14 December were missing here.
 - **Status:** published with Akarsh's yes.
 - **Undo:** revert this pull request.
+
+## 2026-12-22 21:46 IST · Claude Code (Opus 5.6) for Akarsh
+
+- **What:** the content-agents example (README row and `brand.json` note) says its OnceWhile offer has ended and what OnceWhile does now.
+- **Why:** Akarsh: OnceWhile isn't an education platform, and "do github changes to all". It builds AI employees for founders.
+- **Status:** published at Akarsh's request.
+- **Undo:** revert this pull request.
